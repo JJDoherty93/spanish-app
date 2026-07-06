@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aprende Español</title>
+
+  <!-- PWA / iOS home-screen install -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#17120f">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Aprende">
+  <link rel="icon" href="assets/icons/icon-192.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__inner">
+      <h1 class="app-title"><span class="flag">🇪🇸</span> Aprende Español</h1>
+      <p class="app-tagline">Learn from the basics — a little every day</p>
+    </div>
+  </header>
+
+  <main id="screen" class="screen" aria-live="polite"></main>
+
+  <nav id="tabbar" class="tabbar" aria-label="Sections"></nav>
+
+  <!-- Live region for one-off status messages (e.g. no Spanish voice found). -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

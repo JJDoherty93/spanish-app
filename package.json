@@ -1,0 +1,11 @@
+{
+  "name": "spanish-app",
+  "version": "1.0.0",
+  "description": "Aprende — an iOS-installable PWA that teaches beginner Spanish: grammar, sentence building, spaced-repetition vocab, and tap-to-hear pronunciation.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.cjs",
+    "make-icons": "node scripts/make-icons.cjs"
+  }
+}
